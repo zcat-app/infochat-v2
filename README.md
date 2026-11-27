@@ -1,6 +1,6 @@
 # Infochat v2
 
-Infochat v2 starts as a single Java 25 library. The existing Infochat application owns all runtime behavior, transports and database migrations. This repository currently owns the library build.
+Infochat v2 starts as a single Java 25 library. The existing Infochat application owns all runtime behavior, transports and database migrations. This repository owns the library build and the [app-wide specification for deterministic helpers](docs/spec/deterministic-helpers.md).
 
 ## Build
 
