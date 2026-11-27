@@ -1,0 +1,8 @@
+package app.zcat.infochat.quality;
+
+final class Unbraced {
+    static int count(boolean ready) {
+        if (ready) return 2;
+        return 0;
+    }
+}

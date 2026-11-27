@@ -1,0 +1,7 @@
+package app.zcat.infochat.quality;
+
+final class PackedStatements {
+    static int count(int count) {
+        count++; return count;
+    }
+}

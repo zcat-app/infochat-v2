@@ -1,0 +1,38 @@
+package app.zcat.infochat.quality;
+
+import java.nio.charset.Charset;
+import java.util.concurrent.CompletableFuture;
+
+final class SemanticErrors {
+    enum State {
+        STARTED,
+        FINISHED,
+        CANCELLED
+    }
+
+    static boolean sameText(String first, String second) {
+        return first == second;
+    }
+
+    static String label(State state) {
+        switch (state) {
+            case STARTED:
+                return "started";
+            case FINISHED:
+                return "finished";
+        }
+        return "unknown";
+    }
+
+    static void load() {
+        CompletableFuture.supplyAsync(Charset::defaultCharset);
+    }
+
+    static String status() {
+        return null;
+    }
+
+    static String decode(byte[] payload) {
+        return new String(payload);
+    }
+}

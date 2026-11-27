@@ -1,0 +1,28 @@
+package app.zcat.infochat.quality;
+
+import java.util.concurrent.CompletableFuture;
+import org.jspecify.annotations.Nullable;
+
+record Readable(int threshold) {
+    Readable {
+        if (threshold < 0) {
+            throw new IllegalArgumentException("Negative threshold");
+        }
+    }
+
+    String describe(Object value) {
+        return switch (value) {
+            case Integer n when n >= threshold -> "at or above threshold";
+            case String text -> text;
+            default -> "unknown";
+        };
+    }
+
+    @Nullable String optionalLabel(boolean present) {
+        return present ? "ready" : null;
+    }
+
+    CompletableFuture<String> later(String text) {
+        return CompletableFuture.completedFuture(text);
+    }
+}

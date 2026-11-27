@@ -1,0 +1,13 @@
+package app.zcat.infochat.quality;
+
+final class PackedSwitch {
+    enum Verdict {
+        SUPPORTED,
+        UNSUPPORTED,
+        UNKNOWN
+    }
+
+    static String reason(Verdict verdict) {
+        return switch (verdict) { case SUPPORTED -> "entailed"; case UNSUPPORTED -> "not_entailed"; case UNKNOWN -> "uncertain"; };
+    }
+}

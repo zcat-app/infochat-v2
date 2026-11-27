@@ -1,0 +1,5 @@
+package app.zcat.infochat.quality;
+
+interface PackedMethod {
+    default boolean prepareDelivery() { return true; }
+}

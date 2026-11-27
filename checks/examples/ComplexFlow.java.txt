@@ -1,0 +1,20 @@
+package app.zcat.infochat.quality;
+
+final class ComplexFlow {
+    static void inspect(String input) {
+        if (!input.isEmpty()) {
+            if (input.startsWith("0")) {
+                if (input.length() < 4) {
+                    if (input.endsWith("1")) {
+                        if (input.indexOf('x') < 0) {
+                            try {
+                                Integer.parseInt(input);
+                            } catch (NumberFormatException failure) {
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
