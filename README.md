@@ -29,3 +29,5 @@ Run `./checks/verify-java-rules.sh` to exercise the build rules themselves. It u
 ## Origin
 
 The Maven wrapper and project license come from the [public Infochat source](https://github.com/zcat-app/infochat/tree/3757850ef7d66d4b2d62cd3cf0a0fa17c1b7e637). The wrapper files retain their Apache license headers. See [LICENSE](LICENSE) for the project license.
+
+This temporary branch exercises the pull request verification workflow.
